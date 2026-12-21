@@ -1,5 +1,9 @@
 # Ask "Who", Not "What": Bitcoin Volatility Forecasting with Twitter Data
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+MITNC-1.0 covers only M. Eren Akbiyik's own code and documentation contributions. Other contributors' work, `paper.pdf`, the linked CC BY 4.0 dataset and separately licensed material retain their prior terms. See [license scope](LICENSE).
+
 This repository contains (part of) the code, document and references for the paper '**Ask "Who", Not "What": Bitcoin Volatility Forecasting with Twitter Data**' by *M. Eren Akbiyik, Mert Erkul, Killian Kämpf, Dr. Vaiva Vasiliauskaite* and *Dr. Nino Antulov-Fantulin* at ETH Zürich. This work is published in the Proceedings of the Sixteenth ACM International Conference on Web Search and Data Mining (WSDM '23).
 
 ## Dataset
